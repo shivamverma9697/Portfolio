@@ -1,0 +1,15 @@
+ .body{
+    width: 90%;
+    height: auto;
+    text-align: center;
+ }
+
+ div:target:hover{
+    background-color: aqua;
+    transition: all 2sec;
+ }
+ p::target-text:hover{
+    background-color: aquamarine;
+    
+
+ }

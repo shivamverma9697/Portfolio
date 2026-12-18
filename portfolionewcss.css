@@ -1,0 +1,719 @@
+ 
+body{
+	margin:0px;
+	font-family: sans-serif;
+	font-size: 30px;
+}
+/*Header image*/
+ #body-header{
+ 	height: 65vh;
+    opacity: 0.8;
+   background-image: url("./background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 1.2rem;
+	
+	
+
+}
+/*Horizontal List */
+
+.horizontal-list{
+	list-style: none;
+    padding-left: 0px;
+    margin: 0px;
+}
+.horizontal-list li{
+	display: inline-block;
+    margin: 0px 8px 8px 0px;
+    font-weight: 100;
+    font-size: 0.9rem;
+
+
+}
+.horizontal-list li a{
+	color: white;
+	text-decoration: none;
+
+}
+
+.nav-menu {
+    display: flex;              /* horizontal layout */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+	/* gap: 20px;   */
+    justify-content:center;    /* center menu items horizontally */
+    align-items: center;        /* vertically align links */
+    width: 100%;                /* take full width */
+    position: static;           /* normal flow */
+    background: none;           /* remove mobile background */
+    flex-direction: row;        /* horizontal links */
+}
+
+/* .nav-menu li {
+    margin: 0 10px;             /* space between menu items */
+} */
+.nav-menu li a:hover{
+	color: lightgray;
+	border-bottom: 2px solid lightgray;
+
+
+}
+.nav-menu li a{
+	color: white;
+    text-decoration: none;
+    transition: color 0.5s, border-bottom 4s, margin-left 20px;
+}
+
+
+
+.text-center{
+	text-align: center;
+}
+/*My Name*/
+
+#my-name{
+	font-size: 3rem;
+    letter-spacing: 0.1rem;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    
+
+}
+
+/*social icon*/
+#social-container{
+	margin-top: 20vh;
+
+}
+.social-icon li a img{
+       border-radius: 50%;
+       height: 1rem;
+       width: 1rem;
+       padding: 10px;
+
+     
+
+}
+.social-icon li a img:hover{
+    box-shadow: 0px 0px 6px 4px rgba(230, 196, 196, 0.3);
+    
+
+}
+
+#profile-pic img{
+	width: 20rem;
+	height: 20rem;
+	border-radius: 50%;
+	padding: 10px;
+}
+/*Abut section*/
+
+#About p{
+	margin-top: 30vh;
+	color: grey;
+
+}
+#About p b{
+	color: darkblue;
+	
+	}
+/*section color	*/
+
+section{
+	
+	width: 100%;
+	flex-direction: column;
+	display: flex;
+}
+/*section:nth-child(2n){
+	background-color: white;
+}
+section:nth-child(2n+1){
+	background-color: grey;
+}*/
+
+/*Skill section*/
+
+#Skill img{
+	width: 20vw;
+	height: 20vh;
+	margin-top: 5vh;
+	}
+#skills{
+	text-transform: uppercase;
+	font-weight: 700;
+	font-size: 3rem;
+	color: #02022e;
+	font-family: sans-serif;
+}
+
+#l1{
+	background-color: lightblue;
+	border-radius:20rem;
+	padding:20px;
+	margin: 10px;
+
+}
+/*Skills Section*/
+
+
+.skills-display {
+    width: 90vw;
+    margin-left: 5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+}
+
+.skill-progress {
+    width: 7rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+
+.skill-progress2 {
+    width: 15rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+.skill-progress3 {
+    width: 8rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+
+.skill-progress4 {
+    width: 18rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+.skill-progress5 {
+    width: 12rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+.skill-progress6 {
+    width: 16rem;
+    height: 1.4rem;
+    background-color: lightgrey;
+    border-radius: 0.8rem;
+    /*border: 2px solid black;*/
+}
+
+.skill-progress > div {
+    border-radius: 20px 0px 0px 20px;
+}
+
+.skill-name div{
+    color: white;
+    font-size: 1rem;
+    text-align: left;
+    margin-left: 5px;
+
+}
+
+/* Common Margin Classes */
+.mb75px {
+    margin-bottom: 75px;
+}
+
+/*common color classes */
+
+.text-highlight {
+    color: #2857a4;
+    font-weight: 600;
+
+}
+
+.mb-blue {
+    background-color: #2857a4;
+}
+
+.mb-orange{
+	background-color: orangered;
+}
+
+.mb-red{
+	background-color: red;
+}
+.mb-cyan{
+	background-color:darkcyan;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+
+.mb-green{
+		background-color: greenyellow;
+		border-radius: 0.8rem 0 0 0.8rem;
+}
+
+.mb-ocean{
+	background-color: seagreen;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+.mb-lightblue{
+	background-color: darkblue;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+.mb-darkgreen{
+	background-color: darkgreen;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+
+.mb-sop{
+	background-color: #0CDDF6;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+.mb-vm{
+	background-color: #5505F5 ;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+
+.mb-asset{
+	background-color: #3A6B03;
+	border-radius: 0.8rem 0 0 0.8rem;
+}
+
+
+/*Percentage Classes */
+
+.eighty-five-percent {
+    width: 85%;
+    height: inherit;
+}
+.ninty-five-percent {
+    width: 90%;
+    height: inherit;
+
+}
+
+.height3 {
+    width: 12rem;
+    height: inherit;
+}
+
+.height4{
+	width: 6rem;
+	height: inherit;
+}
+
+.height5{
+	width: 15rem;
+	height: inherit;
+}
+.height6{
+	width: 13rem;
+	height: inherit;
+}
+
+/*Contact section*/
+
+/*Gradient*/
+
+.gradient-contact{
+	height: auto;
+	
+    background-image: linear-gradient(to right top, #2857a4, #364d94, #3d4385, #403975, #403066);
+}
+
+#contact{
+	color: white;
+	margin: 5px;
+
+}
+
+
+textarea, input, button {
+  line-height: 1.5rem;
+  border: 0;
+  outline: none;
+  font-family: inherit;
+  appearance: none;
+}
+textarea, input {
+  color: white;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='24'><rect fill='rgb(229, 225, 187)' x='0' y='23' width='10' height='1'/></svg>");
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+textarea {
+ width: 45%;
+ height:30px;
+ resize: both;
+ overflow: visible;
+}
+input {
+ width: 45%;
+ margin-bottom: 1rem;
+  &[type=text]:invalid, [type=email]:invalid;
+    box-shadow: none;
+    margin-bottom: 5px;
+}
+button {
+ padding: 0.5rem 1rem;
+ border-radius: 0.25rem;
+ color: white;
+ font-size: 1rem;
+ transition: background-color 0.2s;
+  &:hover,:focus 
+    outline: none;
+    background-color: transparent;
+    border: 2px solid white;
+    margin-left: 18%;
+
+
+}
+
+button:hover{
+	background-color: black;
+}
+article{
+	margin-left: 5%;
+}
+
+/*Contect section right side*/
+aside{
+  width: 45%;
+  margin-right: 5%;
+  float: right;
+  background-color: transparent;
+  margin-top: none;
+  
+}
+aside p h{
+	font-size: 20px;
+	font-family:monospace ;
+	font-weight: 600;
+	text-align: center;
+	line-height: none;
+}
+#textmet{
+	
+	margin: none;
+	font-size: 15px;
+	line-height: none;
+
+}
+/*Social container end*/
+.social-icon1 li a img{
+       height: 1.2rem;
+       width: 1.2rem;
+       margin-inline: 2rem;
+       text-align: center;
+       margin-bottom: 5rem;
+       margin-top: -2.5rem;
+
+      
+   }
+   .social-icon1 li a img:hover{
+    box-shadow: 0px 0px 6px 4px rgba(230, 196, 196, 0.3);
+    
+}
+
+/*Portfolio*/
+#portfolio{
+	
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+#portfolio img{
+	width: 20rem;
+	height: 20rem;
+}
+
+section:target{
+	background-color:lightcyan;
+}
+
+a:visited{
+	color:red;
+}
+a:link{
+	color:darkblue;
+}
+
+/*Experience*/
+
+.timeline{
+	position: relative;
+	width: 90%;
+/*	border: 2px solid black;*/
+	left: 5%;
+
+}
+.timeline:hr.new1{
+
+	align-items: center;
+	position: fixed;
+	justify-content: colum;
+}
+.timeline-box{
+	position: relative;
+	width: 40%;
+	left:5%;
+	padding: 5px;
+	margin: 5px;
+/*	border: 2px solid black;*/
+	min-height: 150px;
+
+
+}
+
+.timeline-box:nth-child(2n){
+	left: 53%;
+}
+
+.timeline-box ul li{
+	font-size: 15px;
+	font-weight: 500;
+	list-style:none;
+}
+.timeline-box span{
+	text-align: right;
+	font-size: 18px;
+	font-weight: 600;
+	color: darkblue;
+
+}
+.timeline-box h4{
+	text-align: left;
+	font-size: 23px;
+	text-transform: frist-letter(uppercase);
+	color: darkgreen;
+}
+
+.timeline-box:nth-child(2n+1)::after{
+	content: '';
+	position: absolute;
+	border-radius: 50%;
+	top: 28%;
+	width: .5em;
+	height: .5em;
+	right: -11%;
+	background-color: royalblue;
+	z-index: 2;
+	opacity: .8rem;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+}
+.timeline-box:nth-child(2n)::after{
+	content: '';
+	position: absolute;
+	border-radius: 50%;
+	top: 10%;
+	width: .5em;
+	height: .5em;
+	left: -9.5%;
+	background-color: royalblue;
+	z-index: 2;
+	opacity: .8rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	
+}
+.timeline-devider{
+	position: absolute;
+	border: 3px dashed skyblue;
+	height: 83%;
+	width: 0;
+	top: 7%;
+	left: 50%;
+}
+.timeline-traveler{
+	color: rgb(13, 5, 58);
+	position: sticky;
+	top: 15%;
+	transform: rotate(0deg);
+	display: flex;
+	justify-content:center ;
+	z-index: 3;
+	
+
+}
+#education .timeline-traveler i {
+    color: rgb(21, 5, 161);
+    font-size: 1.5rem;
+	top: 15%;
+    transform: rotate(0deg); /* or just remove this line */
+    display: flex;
+    justify-content: center;
+    z-index: 3;
+	
+}
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets and smaller laptops */
+/* Mobile screens */
+@media (max-width: 600px) {
+
+    .timeline {
+        width: 100%;         /* take full screen width */
+        margin-left: 0;      /* remove offset */
+        padding-left: 0;     /* no extra padding */
+        overflow-x: hidden;  /* prevent horizontal scroll */
+    }
+
+    /* Vertical line */
+    .timeline-devider {
+        position: absolute;
+        top: 0;
+        left: 0; /* align to left */
+        width: 4px;
+        height: 100%;
+        background: linear-gradient(to bottom, #ccc 25%, transparent 25%, transparent 50%, #ccc 50%, #ccc 75%, transparent 75%, transparent);
+        background-size: 4px 40px; /* makes dotted/striped effect */
+        z-index: 1;
+    }
+
+    /* Traveler icon sticky on scroll */
+    .timeline-traveler {
+        position: sticky;
+        top: 10px; /* distance from top */
+        left: -20px; /* place over line */
+        z-index: 2;
+        font-size: 2rem;
+        color: #180246;
+    }
+
+     .timeline-box {
+        width: 100% !important; /* full width of screen */
+        margin-left: 0 !important;
+        padding-left: 0;         /* remove space for dot */
+        box-sizing: border-box;  /* include padding in width */
+    }
+	 .timeline-box::after,
+    .timeline-box h4::before {
+        display: none !important;
+    }
+
+    /* Timeline dots on left */
+    .timeline-box::after {
+        content: '';
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        width: 0.5em;
+        height: 0.5em;
+        border-radius: 50%;
+        background-color: royalblue;
+        z-index: 2;
+    }
+	
+.timeline-box h4 {
+        position: relative;
+        margin-left: 10px; /* spacing from dot */
+	
+}
+ .timeline-box h4::before {
+        content: '';
+        position: absolute;
+        left: -30px; /* position on vertical line */
+        top: 50%; /* align with heading text */
+        transform: translateY(-50%);
+        width: 0.7em;
+        height: 0.7em;
+        border-radius: 50%;
+        background-color: royalblue;
+        z-index: 2;
+    }
+
+    /* Hide old dots for mobile */
+     .timeline-box::after {
+        display: none !important;
+    }
+
+    /* Traveler icon (car) left-aligned */
+    .timeline-devider {
+        justify-content: flex-start !important;
+        margin-left: 20px;
+    }
+ 
+  
+}
+
+
+
+section {
+  padding: 2rem 5%;
+  box-sizing: border-box;
+}
+
+#home-btn {
+    position: fixed; /* stays visible while scrolling */
+    bottom: 20px;    /* distance from bottom */
+    right: 20px;     /* distance from right */
+    background-color: #2460c05c;
+    color: rgba(233, 233, 233, 0.972);
+    padding: 10px 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: background-color 0.3s, transform 0.3s;
+    z-index: 1000;   /* stays above other content */
+}
+
+#home-btn:hover {
+    background-color: #01030ce7;
+    transform: scale(1.1);
+}
+
+#home-btn svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    fill: white; /* icon color */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hamburger Menu for Mobile */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1001; /* above nav */
+}
+
+.hamburger div {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Animate to X when open */
+.hamburger.open div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open div:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.open div:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
